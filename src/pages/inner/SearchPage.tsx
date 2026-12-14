@@ -6,11 +6,10 @@ import { ArrowCircle, Band, ChipFilter, DarkHero } from '../../components/site/b
 import { ENGAGEMENT_MODELS, SERVICE_LINES, STANDARDS } from '../../data/capabilities'
 import { INDUSTRIES } from '../../data/industries'
 import { TECHNOLOGIES } from '../../data/technologies'
-import { INSIGHTS } from '../../data/insights'
-import { ROUTES, SHOW_INSIGHTS, insightPath } from '../../lib/routes'
+import { ROUTES } from '../../lib/routes'
 import { approachBackdrop } from '../../lib/assets'
 
-type Kind = 'Page' | 'Industry' | 'Capability' | 'Technology' | 'Insight'
+type Kind = 'Page' | 'Industry' | 'Capability' | 'Technology'
 
 type Entry = {
   id: string
@@ -32,11 +31,6 @@ const INDEX: Entry[] = [
   { id: 'p:capabilities', kind: 'Page', title: 'Engineering Services', to: ROUTES.capabilities, excerpt: 'From concept to deployment, our engineering services span embedded systems, electronics, software, safety and validation.', keywords: 'capabilities services lifecycle engagement' },
   { id: 'p:rd', kind: 'Page', title: 'Engineering & R&D', to: ROUTES.engineering, excerpt: 'Labs for electronics, embedded software and validation — including HIL rigs for faster, safer testing.', keywords: 'r&d research hosur tech center lab' },
   { id: 'p:quality', kind: 'Page', title: 'Quality & Standards', to: ROUTES.quality, excerpt: 'Proven processes, international standards and rigorous validation — so every product performs as designed.', keywords: 'certification deming iso validation mil sil hil' },
-  // Insights (the landing page and every article) is indexed only while
-  // SHOW_INSIGHTS is on — today it is placeholder content; see routes.ts.
-  ...(SHOW_INSIGHTS
-    ? [{ id: 'p:insights', kind: 'Page' as const, title: 'Insights & Resources', to: ROUTES.insights, excerpt: 'Stay updated with the latest developments in engineering, software and defence technologies.', keywords: 'news articles case studies whitepapers events' }]
-    : []),
   { id: 'p:careers', kind: 'Page', title: 'Careers', to: ROUTES.careers, excerpt: 'Join a young software & product-engineering division inside Lucas-TVS.', keywords: 'jobs roles hiring openings work' },
   { id: 'p:contact', kind: 'Page', title: 'Contact Us', to: ROUTES.contact, excerpt: 'Tell us about your programme and we’ll route it to the engineering team that owns it.', keywords: 'enquiry address phone email hosur' },
   { id: 'p:privacy', kind: 'Page', title: 'Privacy Policy', to: ROUTES.privacy, excerpt: 'How we collect, use, and share your personal information, and how to manage your privacy settings.', keywords: 'privacy cookies personal data gdpr rights consent' },
@@ -81,24 +75,14 @@ const INDEX: Entry[] = [
     excerpt: t.blurb,
     keywords: t.items.join(' '),
   })),
-  ...(SHOW_INSIGHTS ? INSIGHTS : []).map((n) => ({
-    id: `n:${n.slug}`,
-    kind: 'Insight' as const,
-    title: n.title,
-    to: insightPath(n.slug),
-    excerpt: n.summary,
-    keywords: `${n.category} ${n.label}`,
-  })),
 ]
 
-// The "Insight" chip only appears while there are Insight entries to filter to.
 const KINDS: ('All' | Kind)[] = [
   'All',
   'Page',
   'Industry',
   'Capability',
   'Technology',
-  ...(SHOW_INSIGHTS ? (['Insight'] as const) : []),
 ]
 
 const SUGGESTIONS = ['Battery', 'AUTOSAR', 'Functional safety', 'IIoT', 'Defence electronics', 'Careers']
@@ -153,7 +137,7 @@ export default function SearchPage() {
         crumbs={[{ label: 'Search' }]}
         title="Search the"
         accent="site."
-        intro={`Pages, engineering services, ${SHOW_INSIGHTS ? 'technologies and insights' : 'and technologies'} — searched as you type.`}
+        intro="Pages, engineering services and technologies — searched as you type."
       />
 
       <Band tone="mute">

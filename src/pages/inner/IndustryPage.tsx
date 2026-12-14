@@ -18,7 +18,7 @@ import { BAT, INDUSTRIES, industryBySlug, type Industry } from '../../data/indus
 import { CATALOGUE_URL, productsIn } from '../../data/products'
 import { DEFENCE_PLATFORMS } from '../../data/defenceSupplied'
 import { insightFeature } from '../../lib/assets'
-import { ROUTES, insightPath } from '../../lib/routes'
+import { ROUTES } from '../../lib/routes'
 import NotFoundPage from './NotFoundPage'
 
 /** The "<Sector> Products." band — hidden on every industry page (14 Oct). */
@@ -184,9 +184,6 @@ function BatBand() {
               {text}
             </p>
           ))}
-          <div className="flex flex-wrap gap-3">
-            <Pill to={insightPath('lucas-tvs-invests-in-bat-germany')}>Read the story</Pill>
-          </div>
         </div>
 
         <div className="flex min-w-0 grow flex-col gap-3.5">

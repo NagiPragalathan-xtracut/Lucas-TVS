@@ -1,6 +1,5 @@
 import { useEffect } from 'react'
 import { INDUSTRIES } from '../data/industries'
-import { INSIGHTS } from '../data/insights'
 
 /**
  * Per-route head tags: title, meta description, canonical, Open Graph,
@@ -35,7 +34,7 @@ export type PageMeta = {
    */
   title: string
   description: string
-  /** Keep out of search results: old homepage variants, search, Insights. */
+  /** Keep out of search results (today: /search). */
   noindex?: boolean
   /** Leave out of sitemap.xml without noindexing (unused today). */
   sitemap?: false
@@ -44,7 +43,7 @@ export type PageMeta = {
 export const HOME_TITLE = 'Lucas-TVS — Engineering the Future'
 
 export function fullTitle(meta: PageMeta) {
-  // The homepage (and its old variants) already carry the full title.
+  // The homepage already carries the full title.
   return meta.title === HOME_TITLE ? HOME_TITLE : `${meta.title} — ${SITE_NAME}`
 }
 
@@ -55,19 +54,8 @@ const HOME: PageMeta = {
     'Embedded systems, software-defined platforms, electronics, controls and validation — engineering for Automotive, Industrial and Defence & Aerospace programmes.',
 }
 
-/**
- * Insights is hidden until real articles exist (Oct 30): the pages still
- * render, but every /insights route is noindexed and left out of the
- * sitemap. Lift this when the content is real.
- */
-const INSIGHTS_HIDDEN = true
-
 const STATIC_META: Record<string, PageMeta> = {
   '/': HOME,
-  // Superseded homepage variants — still routable, never indexed.
-  '/home1': { ...HOME, noindex: true },
-  '/new-home': { ...HOME, noindex: true },
-  '/home2': { ...HOME, noindex: true },
   '/about': {
     title: 'About Us',
     description:
@@ -103,12 +91,6 @@ const STATIC_META: Record<string, PageMeta> = {
     description:
       'For the Lucas-TVS group’s sustainability commitments and reporting, visit the corporate site.',
   },
-  '/insights': {
-    title: 'Insights & Resources',
-    description:
-      'Stay updated with the latest developments in engineering, software and defence technologies.',
-    noindex: INSIGHTS_HIDDEN,
-  },
   '/careers': {
     title: 'Careers',
     description:
@@ -137,19 +119,6 @@ export const ROUTE_META: Record<string, PageMeta> = {
   ...STATIC_META,
   ...Object.fromEntries(
     INDUSTRIES.map((i) => [`/industries/${i.slug}`, { title: i.label, description: i.intro }]),
-  ),
-  ...Object.fromEntries(
-    INSIGHTS.map((a) => [
-      `/insights/${a.slug}`,
-      {
-        title: a.title,
-        // Some summaries are still placeholder text; don't publish those.
-        description: a.summary.startsWith('Lorem')
-          ? STATIC_META['/insights'].description
-          : a.summary,
-        noindex: INSIGHTS_HIDDEN,
-      },
-    ]),
   ),
 }
 

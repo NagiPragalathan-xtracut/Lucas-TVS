@@ -99,8 +99,7 @@ export function PageShell({
         mutates DOM that React owns — and its cleanup puts the original
         markup back. Where a navigation swaps one page component for
         another that is harmless, because the old nodes are discarded. But
-        three of these routes are parameterised (`/industries/:slug`,
-        `/products/:slug`, `/insights/:slug`), and moving between two of
+        `/industries/:slug` is parameterised, and moving between two of
         their params keeps the same component mounted, so React reuses the
         very <h1> the cleanup is about to overwrite. Automotive's headline
         appeared on the Industrial page exactly this way.

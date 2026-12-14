@@ -23,7 +23,6 @@ export const ROUTES = {
   defence: '/industries/defence-aerospace',
   quality: '/quality',
   sustainability: '/sustainability',
-  insights: '/insights',
   careers: '/careers',
   contact: '/contact',
   search: '/search',
@@ -31,27 +30,8 @@ export const ROUTES = {
   privacy: '/privacy-policy',
 } as const
 
-/**
- * 30 Oct (launch audit): Insights is hidden site-wide. /insights and its
- * nine articles are still placeholder (cover-image boxes, lorem copy,
- * "The full article is on its way"), so nothing on the live site links to
- * them and the search index leaves them out. The routes themselves stay
- * registered in App.tsx (and are noindexed), so a stray old link still
- * lands somewhere.
- *
- * This is the one switch: the homepage "Insights & Events" section, the
- * search index's Insight entries and the Insight filter chip all read it.
- * Set it to true once real articles exist — and add a footer/nav link back
- * here if the client wants one.
- */
-export const SHOW_INSIGHTS: boolean = false
-
 export function productPath(slug: string) {
   return `${ROUTES.products}/${slug}`
-}
-
-export function insightPath(slug: string) {
-  return `${ROUTES.insights}/${slug}`
 }
 
 export type NavItem = {
@@ -66,7 +46,7 @@ export type NavItem = {
  * Products, Quality and Insights were dropped from the bar on review
  * (13 Oct); their pages still exist. Products is back as a child of
  * Capabilities (30 Oct); Products, Quality and Sustainability are linked
- * from the footer. Insights is hidden for now — see `SHOW_INSIGHTS`.
+ * from the footer.
  * Industries gains a dropdown because the wireframes give it three child
  * pages and a landing page.
  */
@@ -129,7 +109,7 @@ export type FooterColumn = {
  * 30 Oct (launch audit): Products & Platforms, Quality & Standards and
  * Sustainability had no link anywhere in the header or footer — reachable
  * only by typing the URL. They are added here (and to SiteFooterHome3's
- * own copy of these columns). Insights stays out; see `SHOW_INSIGHTS`.
+ * own copy of these columns).
  */
 export const FOOTER_COLUMNS: FooterColumn[] = [
   {

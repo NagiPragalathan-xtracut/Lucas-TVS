@@ -15,8 +15,7 @@ const DESTINATIONS = [
 
 /**
  * 404. Not drawn in the reference; built from its blocks. Rendered for any
- * unknown path, and by the three parameterised pages (/products/:slug,
- * /industries/:slug, /insights/:slug) when the slug matches nothing.
+ * unknown path, and by /industries/:slug when the slug matches nothing.
  */
 export default function NotFoundPage() {
   return (

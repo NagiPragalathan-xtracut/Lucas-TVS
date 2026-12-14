@@ -14,16 +14,8 @@ import logoLucasTvsFooter from '../assets/image33.webp'
 // cards; the mark itself is unchanged. Navy — for light backgrounds only.
 import logoInel from '../assets/Logos/inel-logo.png'
 
-// Hero ----------------------------------------------------------------
-// Poster frame shown before the clip loads, and as the static fallback
-// when scroll-scrub motion is skipped (prefers-reduced-motion).
-import heroBackdrop from '../assets/hero-backdrop.webp'
-import heroArmMotion from '../assets/hero-arm-motion.mp4'
-
-// Hero — 3-domain diagonal slider (Home2 and Home3) ---------------------
+// Hero — homepage clip ------------------------------------------------
 import heroSlideAutomotive from '../assets/Hero/slide1.mp4'
-import heroSlideIndustrial from '../assets/Hero/slide2.mp4'
-import heroSlideDefenceAerospace from '../assets/Hero/slide3.mp4'
 
 // Hero — Industry page Industrial and Defence clips. The Industrial industry
 // page uses the supplied connected-operations loop; Defence drops the space
@@ -43,7 +35,6 @@ import heroSlideIndustrialHome3 from '../assets/Hero/industrial-connected-operat
 import heroSlideDefenceAerospaceHome3 from '../assets/Hero/h3-defence.mp4'
 
 // Focus areas — one backdrop per tab (Home2 only) ----------------------
-import focusElectrification from '../assets/Tabs/tab1.png'
 import focusSoftwareDefined from '../assets/Tabs/tab2.png'
 import focusAutomation from '../assets/Tabs/tab3.png'
 import focusMissionCritical from '../assets/Tabs/tab4.png'
@@ -54,48 +45,9 @@ import focusAiDigital from '../assets/Tabs/tab5.webp'
 // straight on the lime tile. Folder names carry the client's numbering
 // (image 37-56 run tab 1 -> tab 5); the export names below say what each
 // one actually is.
-import productInverter from '../assets/Tabs/tab1 img/image 37.png'
-import productTractionMotor from '../assets/Tabs/tab1 img/image 38.png'
-import productBms from '../assets/Tabs/tab1 img/image 39.png'
 import productVcu from '../assets/Tabs/tab1 img/image 40.png'
 
-import productVehicleComputingUnit from '../assets/Tabs/tab2 img/image 41.png'
-import productDomainController from '../assets/Tabs/tab2 img/image 42.png'
-import productCloudIntegration from '../assets/Tabs/tab2 img/image 43.png'
-import productCybersecurity from '../assets/Tabs/tab2 img/image 44.png'
-
-import productIndustrialRobotics from '../assets/Tabs/tab3 img/image 45.png'
-import productMachineVision from '../assets/Tabs/tab3 img/image 46.png'
-import productAgvAmr from '../assets/Tabs/tab3 img/image 47.png'
-import productSmartFactory from '../assets/Tabs/tab3 img/image 48.png'
-
-import productRuggedCompute from '../assets/Tabs/tab4 img/image 49.png'
-import productDefenceAvionics from '../assets/Tabs/tab4 img/image 50.png'
-import productSurveillanceComms from '../assets/Tabs/tab4 img/image 51.png'
-import productSafetyCriticalControl from '../assets/Tabs/tab4 img/image 52.png'
-
-import productCloudEngineering from '../assets/Tabs/tab 5 img/image 53.png'
-import productDataPlatforms from '../assets/Tabs/tab 5 img/image 54.png'
-import productAiMl from '../assets/Tabs/tab 5 img/image 55.png'
-import productDigitalEngineering from '../assets/Tabs/tab 5 img/image 56.png'
-
-// Customer logos (marquee under the hero) ------------------------------
-import logoZf from '../assets/zf-logo-std-blue3-cc1.svg'
-import logoUltraviolette from '../assets/group1.svg'
-import logoRiver from '../assets/blueriverlogo1.svg'
-import logoRehlko from '../assets/group2.svg'
-import logoRoyalEnfield from '../assets/group3.svg'
-import logoHeroMotoCorp from '../assets/group4.svg'
-import logoBajaj from '../assets/layer1.svg'
-import logoTvsMotor from '../assets/tvs-motors-seeklogo1.svg'
-import logoGenerac from '../assets/generac-power-systems-logo1.webp'
-import logoPiaggio from '../assets/group6.svg'
-import logoGreavesCotton from '../assets/greaves-cotton287098336212081.webp'
-import logoPolaris from '../assets/group7.svg'
-import logoLombardini from '../assets/lombardini1.webp'
-
 // Who we are ----------------------------------------------------------
-import facilityAerial from '../assets/rectangle5.webp'
 // Home3 only. Replaces the aerial campus shot above, which the 16 Sep
 // review ruled out along with all other plant and factory imagery — the
 // division sells software and services, and hardware photography sends the
@@ -206,7 +158,6 @@ import solutionsBgVehicle from '../assets/Solutions/bg-vehicle.webp'
 // "across all three sectors" in a way the vehicle alone did not.
 import solutionsBgServices from '../assets/Solutions/bg-engineering-stack.webp'
 import solutionsBgTechnologies from '../assets/Solutions/bg-silicon-stack.webp'
-import solutionsBgIndustry from '../assets/Solutions/bg-connected-globe.webp'
 // 30 Sep: pale mint waves behind the Solutions finder's panel, all four tabs.
 import solutionsPanelWaves from '../assets/Solutions/bg-waves.webp'
 
@@ -215,38 +166,15 @@ import solutionsPanelWaves from '../assets/Solutions/bg-waves.webp'
 // and links were left behind so the card text stays live.
 import reachEngineering from '../assets/Contact/reach-engineering.webp'
 import reachCareers from '../assets/Contact/reach-careers.webp'
-import reachMedia from '../assets/Contact/reach-media.webp'
 
-import productAcGenerator from '../assets/Solutions/Products/ac-generator.webp'
 import productIsgController from '../assets/Solutions/Products/isg-controller.webp'
-import productIgnitionCoils from '../assets/Solutions/Products/ignition-coils.webp'
-import productInverterShot from '../assets/Solutions/Products/inverter.webp'
-import productTractionMotorShot from '../assets/Solutions/Products/traction-motor.webp'
 import productBmsShot from '../assets/Solutions/Products/bms.webp'
-import productReductionGear from '../assets/Solutions/Products/reduction-gear.webp'
-import productBatteryCooling from '../assets/Solutions/Products/battery-cooling.webp'
-
-import techElectrification from '../assets/Solutions/tech-electrification.webp'
-import techSoftwareDefined from '../assets/Solutions/tech-software-defined.webp'
-import techAutomation from '../assets/Solutions/tech-automation.webp'
-import techMissionCritical from '../assets/Solutions/tech-mission-critical.webp'
-import techAiDigital from '../assets/Solutions/tech-ai-digital.webp'
-
-import programmeElectrifiedPowertrain from '../assets/Solutions/prog-electrified-powertrain.webp'
-import programmeVehicleControlUnits from '../assets/Solutions/prog-vehicle-control-units.webp'
-import programmeValidationHomologation from '../assets/Solutions/prog-validation-homologation.webp'
-
-// Industries we serve --------------------------------------------------
-import industryTwoThreeWheeler from '../assets/rectangle13.webp'
-import industryPassenger from '../assets/rectangle8.webp'
-import industryCommercial from '../assets/rectangle12.webp'
-import industryIndustrial from '../assets/rectangle14.webp'
 
 // Industries we serve — three sectors -----------------------------------
 // 30 Oct: WebP instead of the 2043x770 PNGs (~2.3 MB each). The homepage
 // sector cards show them at ~300-700px wide, so the card copies are 1280px
-// (~90 KB). Automotive is also the Insights/Article page hero, so it keeps a
-// full-width copy for that and a separate card-sized one for the homepage.
+// (~90 KB). Automotive also keeps a full-width copy alongside the
+// card-sized one the homepage uses.
 import sectorAutomotive from '../assets/1sectors.webp'
 import sectorAutomotiveCard from '../assets/1sectors-card.webp'
 import sectorIndustrial from '../assets/2sectors.webp'
@@ -259,53 +187,14 @@ import menuSectorAutomotive from '../assets/Menu/menu-sector-automotive.webp'
 import menuSectorIndustrial from '../assets/Menu/menu-sector-industrial.webp'
 import menuSectorDefenceAerospace from '../assets/Menu/menu-sector-defence-aerospace.webp'
 
-// Solution showcase (drones) ------------------------------------------
-import solutionShowcase from '../assets/background.webp'
-import tabEv from '../assets/chat-gpt-image-aug62026084046-pm1.webp'
-import tabEnvironment from '../assets/chat-gpt-image-aug62026084425-pm1.webp'
-import tabAutomotive from '../assets/chat-gpt-image-aug62026084659-pm1.webp'
-import tabIndustrial from '../assets/chat-gpt-image-aug62026085012-pm1.webp'
-import tabConsumer from '../assets/chat-gpt-image-aug62026085929-pm1.webp'
-
-// Focus areas — Electrification & Powertrain (Home2 only) --------------
-import focusAreasElectrificationPowertrain from '../assets/focus-areas-electrification-powertrain.png'
-
-// Our Engineering Approach (Home2 only) ---------------------------------
+// Our Engineering Approach ---------------------------------------------
 import approachBackdrop from '../assets/Group 1000002316.webp'
-
-// One Integrated Engineering Stack (Home2 only) -------------------------
-// `software.png` is the original flat artwork (text baked in); the section
-// is now built from live markup over this backdrop instead.
-import integratedStack from '../assets/software.png'
-import integratedStackBackdrop from '../assets/Background (5).png'
 
 // Research & development ----------------------------------------------
 import rndFeature from '../assets/rectangle23.webp'
-import iconProductEngineering from '../assets/chat-gpt-image-aug62026104324-pm1.webp'
-import iconPrototype from '../assets/chat-gpt-image-aug62026104328-pm1.webp'
-import iconSmartManufacturing from '../assets/chat-gpt-image-aug62026104333-pm1.webp'
-import iconFutureTech from '../assets/chat-gpt-image-aug62026104336-pm1.webp'
-
-// Global presence ------------------------------------------------------
-import worldMap from '../assets/background1.webp'
-import flagNp from '../assets/flag-np.svg'
-import flagTr from '../assets/flag-tr.svg'
-import flagSi from '../assets/flag-si.svg'
-import flagJp from '../assets/flag-jp.svg'
-import flagZa from '../assets/flag-za.svg'
-import flagIt from '../assets/flag-it.svg'
-import flagVn from '../assets/flag-vn.svg'
-import flagUs from '../assets/flag-us.svg'
-import flagTh from '../assets/flag-th.svg'
-import flagLk from '../assets/flag-lk.svg'
-import flagBd from '../assets/flag-bd.svg'
-import flagCn from '../assets/flag-cn.svg'
 
 // Awards ---------------------------------------------------------------
 import awardsBackdrop from '../assets/rectangle9986.webp'
-import awardGreatPlaceToWork from '../assets/image34.webp'
-import awardDeming from '../assets/image35.webp'
-import awardAcma from '../assets/image36.webp'
 
 // Why choose us --------------------------------------------------------
 import whyFeature from '../assets/WhyChoose/why-lifecycle-v2.webp'
@@ -333,59 +222,19 @@ import whyTomorrow from '../assets/Careers/why-tomorrow.webp'
 
 // Insights -------------------------------------------------------------
 import insightFeature from '../assets/rectangle23.webp'
-import insightTruck from '../assets/rectangle27.webp'
-import insightCar from '../assets/rectangle28.webp'
 
 export {
   logoLucasTvs,
   logoLucasTvsFooter,
   logoInel,
-  heroBackdrop,
-  heroArmMotion,
   heroSlideAutomotive,
-  heroSlideIndustrial,
-  heroSlideDefenceAerospace,
   heroSlideIndustrialHome3,
   heroSlideDefenceAerospaceHome3,
-  focusElectrification,
   focusSoftwareDefined,
   focusAutomation,
   focusMissionCritical,
   focusAiDigital,
-  productInverter,
-  productTractionMotor,
-  productBms,
   productVcu,
-  productVehicleComputingUnit,
-  productDomainController,
-  productCloudIntegration,
-  productCybersecurity,
-  productIndustrialRobotics,
-  productMachineVision,
-  productAgvAmr,
-  productSmartFactory,
-  productRuggedCompute,
-  productDefenceAvionics,
-  productSurveillanceComms,
-  productSafetyCriticalControl,
-  productCloudEngineering,
-  productDataPlatforms,
-  productAiMl,
-  productDigitalEngineering,
-  logoZf,
-  logoUltraviolette,
-  logoRiver,
-  logoRehlko,
-  logoRoyalEnfield,
-  logoHeroMotoCorp,
-  logoBajaj,
-  logoTvsMotor,
-  logoGenerac,
-  logoPiaggio,
-  logoGreavesCotton,
-  logoPolaris,
-  logoLombardini,
-  facilityAerial,
   aboutEngineering,
   logoBat,
   germanyFlagMap,
@@ -428,31 +277,11 @@ export {
   solutionsBgVehicle,
   solutionsBgServices,
   solutionsBgTechnologies,
-  solutionsBgIndustry,
   solutionsPanelWaves,
   reachEngineering,
   reachCareers,
-  reachMedia,
-  productAcGenerator,
   productIsgController,
-  productIgnitionCoils,
-  productInverterShot,
-  productTractionMotorShot,
   productBmsShot,
-  productReductionGear,
-  productBatteryCooling,
-  techElectrification,
-  techSoftwareDefined,
-  techAutomation,
-  techMissionCritical,
-  techAiDigital,
-  programmeElectrifiedPowertrain,
-  programmeVehicleControlUnits,
-  programmeValidationHomologation,
-  industryTwoThreeWheeler,
-  industryPassenger,
-  industryCommercial,
-  industryIndustrial,
   sectorAutomotive,
   sectorAutomotiveCard,
   sectorIndustrial,
@@ -460,38 +289,9 @@ export {
   menuSectorAutomotive,
   menuSectorIndustrial,
   menuSectorDefenceAerospace,
-  solutionShowcase,
-  tabEv,
-  tabEnvironment,
-  tabAutomotive,
-  tabIndustrial,
-  tabConsumer,
-  focusAreasElectrificationPowertrain,
   approachBackdrop,
-  integratedStack,
-  integratedStackBackdrop,
   rndFeature,
-  iconProductEngineering,
-  iconPrototype,
-  iconSmartManufacturing,
-  iconFutureTech,
-  worldMap,
-  flagNp,
-  flagTr,
-  flagSi,
-  flagJp,
-  flagZa,
-  flagIt,
-  flagVn,
-  flagUs,
-  flagTh,
-  flagLk,
-  flagBd,
-  flagCn,
   awardsBackdrop,
-  awardGreatPlaceToWork,
-  awardDeming,
-  awardAcma,
   whyFeature,
   whyQualityFirst,
   whyEngineeringExcellence,
@@ -505,6 +305,4 @@ export {
   whyCareer,
   whyTomorrow,
   insightFeature,
-  insightTruck,
-  insightCar,
 }
