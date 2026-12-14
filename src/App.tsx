@@ -32,11 +32,17 @@ export default function App() {
             footer jumping up the screen. */}
         <Suspense fallback={<div className="min-h-dvh bg-white" />}>
         <Routes>
-          {/* Home3 is the homepage. The draft variants (/home1, /new-home,
-              /home2) were removed on 14 Dec and now 404; /home3 redirects to /
-              so links already shared to it keep working. */}
+          {/* Home3 is the homepage. Old and removed pages redirect here so
+              shared links and any search ranking land on it: /home3, the draft
+              variants (/home1, /home2, /new-home) and Insights (removed 14 Dec).
+              vercel.json sends the same permanent redirects server-side. */}
           <Route path="/" element={<Home3 />} />
           <Route path="/home3" element={<Navigate to="/" replace />} />
+          <Route path="/home1" element={<Navigate to="/" replace />} />
+          <Route path="/home2" element={<Navigate to="/" replace />} />
+          <Route path="/new-home" element={<Navigate to="/" replace />} />
+          <Route path="/insights" element={<Navigate to="/" replace />} />
+          <Route path="/insights/*" element={<Navigate to="/" replace />} />
 
           {/* Inner pages. Paths are the values in lib/routes.ts — change
               them there and here together. The three industry pages share

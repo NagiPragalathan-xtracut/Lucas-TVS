@@ -4,6 +4,11 @@
   "trailingSlash": false,
   "redirects": [
     { "source": "/home3", "destination": "/", "permanent": true },
+    { "source": "/home1", "destination": "/", "permanent": true },
+    { "source": "/home2", "destination": "/", "permanent": true },
+    { "source": "/new-home", "destination": "/", "permanent": true },
+    { "source": "/insights", "destination": "/", "permanent": true },
+    { "source": "/insights/:path*", "destination": "/", "permanent": true },
     { "source": "/products", "destination": "/capabilities", "permanent": true },
     { "source": "/products/:path*", "destination": "/capabilities", "permanent": true }
   ],
